@@ -36,7 +36,7 @@ const Contact = () => {
         industryType: formData.industry
       };
 
-      const response = await fetch('https://api.ingrainsystems.com/api/demos/bookdemo', {
+      const response = await fetch('https://apibackend.ingrainsystems.com/api/demos/bookdemo', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

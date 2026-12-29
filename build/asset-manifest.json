@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.8db99b55.css",
-    "main.js": "/static/js/main.57611199.js",
+    "main.js": "/static/js/main.85878e7a.js",
     "static/media/task.jpg": "/static/media/task.9d0d38c589c7d12516c6.jpg",
     "static/media/w2.png": "/static/media/w2.86a5c0e31c9d5302e358.png",
     "static/media/w4.png": "/static/media/w4.c4de52347d06a234708a.png",
@@ -29,10 +29,10 @@
     "static/media/ig-logo.png": "/static/media/ig-logo.0cb109d599ea5215957b.png",
     "index.html": "/index.html",
     "main.8db99b55.css.map": "/static/css/main.8db99b55.css.map",
-    "main.57611199.js.map": "/static/js/main.57611199.js.map"
+    "main.85878e7a.js.map": "/static/js/main.85878e7a.js.map"
   },
   "entrypoints": [
     "static/css/main.8db99b55.css",
-    "static/js/main.57611199.js"
+    "static/js/main.85878e7a.js"
   ]
 }

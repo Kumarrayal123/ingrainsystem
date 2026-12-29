@@ -315,7 +315,7 @@ const Price = () => {
     const fetchPlans = async () => {
       try {
         setLoading(true);
-        const response = await fetch('https://api.ingrainsystems.com/api/clients/allplans');
+        const response = await fetch('https://apibackend.ingrainsystems.com/api/clients/allplans');
         const data = await response.json();
         
         const apiPlans = data?.plans || [];

@@ -19,8 +19,8 @@ import {
 } from 'react-icons/fi';
 import ClientSidebar from '../components/ClientSidebar';
 
-const API_URL = 'https://api.ingrainsystems.com/api';
-const BASE_URL = 'https://api.ingrainsystems.com/api';
+const API_URL = 'https://apibackend.ingrainsystems.com/api';
+const BASE_URL = 'https://apibackend.ingrainsystems.com/api';
 
 // ─── PRODUCT NAME TO ICON MAPPING ───
 const getProductIcon = (productName) => {
