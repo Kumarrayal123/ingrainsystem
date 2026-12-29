@@ -41,6 +41,7 @@ const TermsAndConditions = () => {
               </ul>
             </section>
 
+
             <section>
               <h2 className="text-2xl font-semibold text-white mb-4">4. Intellectual Property</h2>
               <p>All website content, logos, designs, and materials are owned by Iryax Global and protected under applicable laws.</p>
